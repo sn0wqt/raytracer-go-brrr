@@ -62,6 +62,10 @@ Measure one thread first, then increase the thread count. Record how many thread
 
 If the main experiments are ready by 7 January, try grouping spheres inside bounding boxes and add a scene with 10,000 spheres. A ray that misses a box can skip the entire group. Measure the time to build the tree separately and show whether it pays off for a single frame.
 
+If we have time for a live demo, use raylib for the window and camera controls and Dear ImGui for the settings. Move with WASD, look around with the mouse and switch between scenes. Let us change the resolution and maximum ray depth and turn individual optimizations on and off.
+
+Show FPS and the time the CPU takes to render a frame. Pause the camera to compare both versions side by side and calculate the speedup using the same view and settings. Keep the GUI separate so we can still run the benchmarks without opening a window.
+
 ## Presentation
 
 Start with the original image and follow one pixel on the rubber ball. Each of us shows a small piece of code, what we expected and what we measured.

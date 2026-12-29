@@ -72,6 +72,12 @@ These come at the end if we have time.
 - [ ] Group spheres in a bounding volume hierarchy (BVH) so a ray can skip whole groups
 - [ ] Measure how many frames it takes to recover the cost of building the tree
 - [ ] Render a scene with 10,000 spheres
+- [ ] Display the rendered scene in a window
+- [ ] Move with WASD and look around with the mouse
+- [ ] Switch scenes and adjust the resolution and maximum ray depth
+- [ ] Turn individual optimizations on and off
+- [ ] Show FPS and CPU rendering time per frame
+- [ ] Compare the original and optimized images side by side and show the speedup for the same view
 
 ## How it works
 
